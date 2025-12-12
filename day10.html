@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Validation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Form Validation</h2>
+
+<form id="myForm" novalidate>
+
+  <div class="row">
+    <label>Name</label>
+    <input type="text" id="name" placeholder="Enter name">
+    <div class="error" id="nErr">Name is required</div>
+  </div>
+
+  <div class="row">
+    <label>Email</label>
+    <input type="text" id="email" placeholder="Enter email">
+    <div class="error" id="eErr">Email is required</div>
+  </div>
+
+  <div class="row">
+    <label>Phone</label>
+    <input type="text" id="phone" placeholder="Enter phone number">
+    <div class="error" id="pErr">Enter 10 digit phone number</div>
+  </div>
+
+  <div class="row">
+    <label>Password</label>
+    <input type="password" id="pass" placeholder="Enter password">
+    <div class="error" id="passErr">Password must be 6 characters</div>
+  </div>
+
+  <div class="row">
+    <label>Confirm Password</label>
+    <input type="password" id="cpass" placeholder="Confirm password">
+    <div class="error" id="cpassErr">Passwords do not match</div>
+  </div>
+
+  <input type="submit" value="Submit">
+
+  <div id="successMsg" class="success">Submitted Successfully</div>
+
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
